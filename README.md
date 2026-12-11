@@ -28,7 +28,6 @@ Outside engineering, I have competed internationally in esports. Competitive gam
 
 ##
 
----
 
 <div align="center">
   <sub>Build carefully. Measure honestly. Iterate relentlessly.</sub>
