@@ -26,19 +26,7 @@ Outside engineering, I have competed internationally in esports. Competitive gam
 
 ![Python](https://img.shields.io/badge/Python-17253A?style=flat-square&logo=python&logoColor=93C5FD) ![PyTorch](https://img.shields.io/badge/PyTorch-17253A?style=flat-square&logo=pytorch&logoColor=FF8C69) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-17253A?style=flat-square&logo=huggingface&logoColor=FDE68A) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-17253A?style=flat-square&logo=scikitlearn&logoColor=FBBF24) ![OpenCV](https://img.shields.io/badge/OpenCV-17253A?style=flat-square&logo=opencv&logoColor=93C5FD) ![SQL](https://img.shields.io/badge/SQL-17253A?style=flat-square&logo=postgresql&logoColor=93C5FD) ![Git](https://img.shields.io/badge/Git-17253A?style=flat-square&logo=git&logoColor=FF8C69) ![Linux](https://img.shields.io/badge/Linux-17253A?style=flat-square&logo=linux&logoColor=FDE68A)
 
-## Selected engineering experience
-
-**Document intelligence & retrieval** — AI assisted engineering report workflows, OCR, retrieval and source grounded generation. Exploring ways to reduce retrieval and generation latency while preserving answer quality.
-
-## Open engineering lab
-
-I am building this public portfolio around small, reproducible experiments and larger end-to-end systems. The initial research agenda is:
-
-- Retrieval quality and chunking trade-offs
-- Transformer internals and efficient inference
-- Semantic caching and agent execution
-
-Public implementations and measured results will be linked here as they are released.
+##
 
 ---
 
