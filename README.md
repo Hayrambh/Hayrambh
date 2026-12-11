@@ -9,9 +9,9 @@
 
 I'm an AI engineer with a Master's in Artificial Intelligence from the University of Technology Sydney. My interests sit at the intersection of machine learning, software engineering and the infrastructure that makes AI useful outside a notebook.
 
-My work has involved retrieval-augmented generation, document intelligence, parameter-efficient fine-tuning and real-time human action recognition. I care about the trade-offs between model quality, latency, cost and reliability.
+My work has involved retrieval augmented generation, document intelligence, parameter efficient fine-tuning and real-time human action recognition. I care about the trade offs between model quality, latency, cost and reliability.
 
-Outside engineering, I have competed internationally in esports. Competitive gaming shaped how I approach experimentation, teamwork and decision-making under pressure.
+Outside engineering, I have competed internationally in esports. Competitive gaming shaped how I approach experimentation, teamwork and decision making under pressure.
 
 ## Engineering focus
 
@@ -28,9 +28,7 @@ Outside engineering, I have competed internationally in esports. Competitive gam
 
 ## Selected engineering experience
 
-**Document intelligence & retrieval** — AI-assisted engineering report workflows, OCR, retrieval and source-grounded generation. Exploring ways to reduce retrieval and generation latency while preserving answer quality.
-
-**Guardian AI** — Collaborative UTS project on real-time human action recognition using pose estimation and temporal models. My contributions included the dashboard, visualisation, alert logic and testing.
+**Document intelligence & retrieval** — AI assisted engineering report workflows, OCR, retrieval and source grounded generation. Exploring ways to reduce retrieval and generation latency while preserving answer quality.
 
 ## Open engineering lab
 
